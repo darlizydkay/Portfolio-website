@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ikechukwu Darlington | Full-Stack Developer & Engineer</title>
+    <meta name="description" content="Ikechukwu Darlington - Full-Stack Developer, Electrical Engineer, IT Support Specialist, and Founder of Ikedike Foundation" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">ID.</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#foundation">Foundation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">🚀 Open to Opportunities</span>
+                <h1 class="glitch-text">Ikechukwu Darlington</h1>
+                <p class="typing-text">Full-Stack Developer | Electrical Engineer | IT Support</p>
+                <p class="hero-description">
+                    Building robust web applications, engineering electrical systems, and driving digital transformation. 
+                    Founder of <strong>Ikedike Foundation</strong> empowering communities through technology and education.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Let's Connect
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/your-github-username" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/Darlington-Ikechukwu" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-dev"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- PHOTO PLACEHOLDER: Replace src with your actual photo -->
+                <div class="profile-pic">
+                    <img src="assets/profile.jpg"  id="profile-photo" />
+                    <div class="profile-overlay">
+
+                        <span><img src="assests/profile.jpg" alt=""></span>
+                    </div>
+                </div>
+                <div class="floating-cards">
+                    <div class="card-icon"><i class="fab fa-react"></i></div>
+                    <div class="card-icon"><i class="fab fa-node-js"></i></div>
+                    <div class="card-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                    <div class="card-icon"><i class="fas fa-cloud"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm <strong>Ikechukwu Darlington</strong> a <strong>Full-Stack Developer</strong>, 
+                        <strong>Electrical Engineer</strong>, and <strong>IT Support Specialist</strong> based in Nigeria. 
+                        With a B.Sc. in Electrical and Electronics Engineering (Second Class Upper) from ESUT, 
+                        I bring a unique blend of technical expertise across software development, electrical systems, 
+                        and IT infrastructure.
+                    </p>
+                    <p>
+                        I've worked with <strong>Transmission Company of Nigeria (TCN)</strong>, <strong>Federal Ministry of Works</strong>, 
+                        and completed my NYSC at <strong>Design & Shelter Ltd</strong> where I managed IT support, 
+                        web development, and digital marketing. I'm also the founder of <strong>Ikedike Foundation</strong>, 
+                        an NGO dedicated to empowering communities through technology and education.
+                    </p>
+                    <div class="stats">
+                        <div><span>5+</span> Projects</div>
+                        <div><span>4</span> Sectors</div>
+                        <div><span>3</span> Certifications</div>
+                    </div>
+                    <!-- PHOTO PLACEHOLDER: Replace href with actual CV file -->
+                    <a href="assets/CV_Ikechukwu_Darlington.pdf" download class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+                <div class="about-image">
+                    <!-- PHOTO PLACEHOLDER: Replace src with actual photo -->
+                    <img src="assets/about-photo.jpg" alt="Ikechukwu Darlington" id="about-photo" />
+                    <div class="experience-badge">
+                        <i class="fas fa-medal"></i>
+                        <span>B.Sc. Electrical Eng.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <div class="skills-tabs">
+                <button class="tab-btn active" data-tab="development">💻 Development</button>
+                <button class="tab-btn" data-tab="engineering">⚡ Engineering</button>
+                <button class="tab-btn" data-tab="it">🖥️ IT & Support</button>
+            </div>
+            <div class="skills-grid active" id="development">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5 & CSS3</h3>
+                    <div class="skill-bar"><div style="width:90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript (ES6+)</h3>
+                    <div class="skill-bar"><div style="width:85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-node-js"></i>
+                    <h3>Node.js & Express</h3>
+                    <div class="skill-bar"><div style="width:80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>MongoDB / MySQL</h3>
+                    <div class="skill-bar"><div style="width:75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>React (Learning)</h3>
+                    <div class="skill-bar"><div style="width:60%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>RESTful APIs</h3>
+                    <div class="skill-bar"><div style="width:80%"></div></div>
+                </div>
+            </div>
+            <div class="skills-grid" id="engineering">
+                <div class="skill-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Power Systems</h3>
+                    <div class="skill-bar"><div style="width:85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Circuit Design</h3>
+                    <div class="skill-bar"><div style="width:80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Automation & Relays</h3>
+                    <div class="skill-bar"><div style="width:75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Troubleshooting</h3>
+                    <div class="skill-bar"><div style="width:90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Technical Reporting</h3>
+                    <div class="skill-bar"><div style="width:85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Electrical Safety</h3>
+                    <div class="skill-bar"><div style="width:80%"></div></div>
+                </div>
+            </div>
+            <div class="skills-grid" id="it">
+                <div class="skill-card">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>TCP/IP, DNS, DHCP</h3>
+                    <div class="skill-bar"><div style="width:85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Windows Server</h3>
+                    <div class="skill-bar"><div style="width:75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-users-cog"></i>
+                    <h3>Active Directory</h3>
+                    <div class="skill-bar"><div style="width:70%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-microsoft"></i>
+                    <h3>Microsoft 365 Admin</h3>
+                    <div class="skill-bar"><div style="width:80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Azure (AZ-900)</h3>
+                    <div class="skill-bar"><div style="width:65%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Wireless Networking</h3>
+                    <div class="skill-bar"><div style="width:75%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <!-- PROJECT IMAGE PLACEHOLDER: Replace src with actual screenshot -->
+                    <div class="project-image" style="background:linear-gradient(135deg,#667eea,#764ba2)">
+                        <img src="assets/project-ecommerce.jpg" alt="Dachelox Clothing" class="project-img" />
+                        <i class="fas fa-shopping-cart project-icon-overlay"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Dachelox Clothing E-Commerce</h3>
+                        <p>Full-stack e-commerce platform with product catalog, shopping cart, checkout flow, and order processing.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                            <span>Node.js</span><span>Express</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background:linear-gradient(135deg,#f093fb,#f5576c)">
+                        <img src="assets/project-wisewave.jpg" alt="Wise Wave Asset Investment" class="project-img" />
+                        <i class="fas fa-chart-line project-icon-overlay"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Wise Wave Asset Investment</h3>
+                        <p>Professional multi-page website for a financial investment brand with structured layouts and interactive elements.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                            <span>Responsive Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">
+                        <img src="assets/project-changeover.jpg" alt="Automatic Changeover Switch" class="project-img" />
+                        <i class="fas fa-exchange-alt project-icon-overlay"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Automatic Changeover Switch</h3>
+                        <p>Designed an automatic power switching system between public utility and generator supply using relays and control logic.</p>
+                        <div class="project-tech">
+                            <span>Circuit Design</span><span>Relays</span>
+                            <span>Control Systems</span><span>Automation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work <span>Experience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2023 - 2024</span>
+                        <h3>IT Support Assistant (NYSC)</h3>
+                        <h4>Design & Shelter Ltd, Abuja</h4>
+                        <ul>
+                            <li>Delivered first-level IT support — resolved workstation, printer, email, and connectivity issues</li>
+                            <li>Assisted with network troubleshooting and coordinated vendor maintenance</li>
+                            <li>Managed Microsoft 365 user accounts, permissions, and password resets</li>
+                            <li>Installed and configured Windows systems and business applications</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2023</span>
+                        <h3>Electrical Engineering Intern</h3>
+                        <h4>Transmission Company of Nigeria (TCN)</h4>
+                        <ul>
+                            <li>Assisted in monitoring high-voltage electrical transmission systems</li>
+                            <li>Participated in fault detection, maintenance procedures, and resolution processes</li>
+                            <li>Supported engineers in technical reporting and field operations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2023</span>
+                        <h3>Engineering Assistant</h3>
+                        <h4>Federal Ministry of Works - Electrical Department</h4>
+                        <ul>
+                            <li>Supervised electrical installations and maintenance checks</li>
+                            <li>Conducted technical inspections and documentation</li>
+                            <li>Gained exposure to public infrastructure electrical systems</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2023 - Present</span>
+                        <h3>Founder & Full-Stack Developer</h3>
+                        <h4>Dachelox Clothing Brand</h4>
+                        <ul>
+                            <li>Designed and developed a complete responsive e-commerce platform</li>
+                            <li>Managed full digital operations including website maintenance and marketing</li>
+                            <li>Handled payment flow improvements and customer data management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ikedike Foundation Section -->
+    <section id="foundation" class="foundation">
+        <div class="container">
+            <h2 class="section-title"><span>Ikedike</span> Foundation</h2>
+            <div class="foundation-grid">
+                <div class="foundation-content">
+                    <div class="foundation-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Empowering Communities Through Technology & Education</h3>
+                    <p>
+                        <strong>Ikedike Foundation</strong> is my NGO dedicated to bridging the digital divide 
+                        and empowering underserved communities with technology skills, educational resources, 
+                        and sustainable development initiatives.
+                    </p>
+                    <div class="foundation-mission">
+                        <div class="mission-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Tech Training</span>
+                        </div>
+                        <div class="mission-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Education Access</span>
+                        </div>
+                        <div class="mission-item">
+                            <i class="fas fa-seedling"></i>
+                            <span>Sustainable Development</span>
+                        </div>
+                        <div class="mission-item">
+                            <i class="fas fa-users"></i>
+                            <span>Community Empowerment</span>
+                        </div>
+                    </div>
+                    <!-- PHOTO PLACEHOLDER: Replace src with foundation photos -->
+                    <div class="foundation-gallery">
+                        <img src="assets/foundation-1.jpg" alt="Foundation Event" />
+                        <img src="assets/foundation-2.jpg" alt="Foundation Training" />
+                        <img src="assets/foundation-3.jpg" alt="Foundation Community" />
+                    </div>
+                    <a href="#" class="btn btn-primary">
+                        <i class="fas fa-heart"></i> Support the Foundation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-wrapper">
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <input type="text" placeholder="Subject" required />
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+                <div class="contact-info">
+                    <div><i class="fas fa-user"></i> Ikechukwu Darlington</div>
+                    <div><i class="fas fa-envelope"></i> Darlingtonike46@gmail.com</div>
+                    <div><i class="fas fa-phone"></i> +234 708 022 9914</div>
+                    <div><i class="fas fa-map-marker-alt"></i> Lagos / Abuja, Nigeria</div>
+                    <div class="social-links">
+                        <a href="https://github.com/your-github-username" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/Darlington-Ikechukwu" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-dev"></i></a>
+                    </div>
+                    <div class="contact-cta">
+                        <p>📄 <a href="assets/CV_Ikechukwu_Darlington.pdf" download>Download My CV</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ikechukwu Darlington. Built with <i class="fas fa-heart" style="color:#ff6b6b"></i> | 
+            <a href="#foundation" style="color:#667eea;text-decoration:none;">Ikedike Foundation</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
